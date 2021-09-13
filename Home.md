@@ -1,8 +1,8 @@
-#Parte 1
+# Parte 1
 
-https://youtu.be/PqcG2ZbcCqg
+[Video] (https://youtu.be/PqcG2ZbcCqg)
 
-#Parte 2
+# Parte 2
 
-https://youtu.be/sZY3FGNjrFM
+[Video] (https://youtu.be/sZY3FGNjrFM)
 
