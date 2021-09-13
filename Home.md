@@ -4,7 +4,7 @@
 
 ## Parte 2
 
-1.[Aplicación](https://youtu.be/sZY3FGNjrFM)
+1. [Aplicación](https://youtu.be/sZY3FGNjrFM)
 
-2.[Base de datos](https://youtu.be/ZDQmIzuz4Vc)
+2. [Base de datos](https://youtu.be/ZDQmIzuz4Vc)
 
