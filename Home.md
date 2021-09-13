@@ -4,5 +4,8 @@
 
 ## Parte 2
 
+Aplicación
 [Video](https://youtu.be/sZY3FGNjrFM)
+Base de datos
+[Video](https://youtu.be/ZDQmIzuz4Vc)
 
