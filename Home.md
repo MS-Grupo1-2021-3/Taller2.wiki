@@ -5,6 +5,5 @@
 ## Parte 2
 
 [Aplicación](https://youtu.be/sZY3FGNjrFM)
-Base de datos
 [Base de datos](https://youtu.be/ZDQmIzuz4Vc)
 
