@@ -4,6 +4,6 @@
 
 ## Parte 2
 
-[Aplicación](https://youtu.be/sZY3FGNjrFM)
-[Base de datos](https://youtu.be/ZDQmIzuz4Vc)
+1.[Aplicación](https://youtu.be/sZY3FGNjrFM)
+2.[Base de datos](https://youtu.be/ZDQmIzuz4Vc)
 
